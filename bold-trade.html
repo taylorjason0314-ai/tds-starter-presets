@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bold Trade — TDS Starter Preset Demo</title>
+<meta name="description" content="Bold Trade Starter preset for Taylor Digital Systems. Plumbing, HVAC, contractors, auto, fitness." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0B1220;
+    --surface: #111827;
+    --fg: #F9FAFB;
+    --muted: #9CA3AF;
+    --line: #1F2937;
+    --accent: #F59E0B;
+    --accent-ink: #0B1220;
+    --danger: #DC2626;
+  }
+  html, body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+  .heading { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 0.01em; text-transform: uppercase; }
+  .accent { background: var(--accent); color: var(--accent-ink); }
+  .accent-text { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .surface { background: var(--surface); }
+  .hairline { border-color: var(--line); }
+  .danger { background: var(--danger); color: #FFF; }
+  .hero-bg {
+    background: linear-gradient(180deg, rgba(11,18,32,0.4) 0%, rgba(11,18,32,0.85) 70%, rgba(11,18,32,1) 100%),
+      url('https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=1800&q=80');
+    background-size: cover;
+    background-position: center;
+  }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- 24/7 ribbon -->
+<div class="danger text-sm font-semibold text-center py-2 uppercase tracking-wider">
+  ⚠ 24/7 Emergency Service · Call <a href="tel:+15035550101" class="underline">(503) 555-0101</a> now
+</div>
+
+<!-- Preset tag bar -->
+<div class="text-xs uppercase tracking-widest text-center py-2 hairline border-b muted">TDS Starter Preset · Bold Trade · Demo Site</div>
+
+<!-- Nav -->
+<header class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+  <div class="heading text-2xl font-bold">Ironclad <span class="accent-text">Plumbing & HVAC</span></div>
+  <nav class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-wider">
+    <a href="#services" class="hover:accent-text">Services</a>
+    <a href="#about" class="hover:accent-text">About</a>
+    <a href="#contact" class="hover:accent-text">Contact</a>
+  </nav>
+  <a href="tel:+15035550101" class="accent heading text-lg font-bold px-5 py-3 rounded">📞 (503) 555-0101</a>
+</header>
+
+<!-- Hero -->
+<section class="hero-bg">
+  <div class="max-w-7xl mx-auto px-6 py-32 md:py-40">
+    <div class="max-w-3xl">
+      <p class="accent-text heading font-semibold mb-4 tracking-widest">Portland · Beaverton · Hillsboro · 24/7</p>
+      <h1 class="heading text-6xl md:text-8xl font-extrabold leading-none mb-6">When it's broken,<br/><span class="accent-text">we fix it fast.</span></h1>
+      <p class="text-xl muted max-w-xl mb-10 leading-relaxed">Licensed plumbing and HVAC techs on call around the clock. Upfront flat-rate pricing. Same-day in most cases.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="tel:+15035550101" class="accent heading text-xl font-bold px-8 py-4 rounded">Call (503) 555-0101</a>
+        <a href="#book" class="border border-2 accent-text heading text-xl font-bold px-8 py-4 rounded" style="border-color: var(--accent)">Request quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="surface hairline border-y">
+  <div class="max-w-7xl mx-auto px-6 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <div><div class="heading text-3xl font-bold accent-text">12 yrs</div><div class="text-xs muted uppercase tracking-wider">In business</div></div>
+    <div><div class="heading text-3xl font-bold accent-text">4.9★</div><div class="text-xs muted uppercase tracking-wider">Google rating</div></div>
+    <div><div class="heading text-3xl font-bold accent-text">24/7</div><div class="text-xs muted uppercase tracking-wider">Emergency</div></div>
+    <div><div class="heading text-3xl font-bold accent-text">Lic. #OR-218</div><div class="text-xs muted uppercase tracking-wider">Bonded & insured</div></div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="max-w-7xl mx-auto px-6 py-24">
+  <p class="accent-text heading font-semibold tracking-widest mb-3">What we do</p>
+  <h2 class="heading text-5xl md:text-6xl font-extrabold mb-12">Plumbing & HVAC, done right the first time.</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="surface p-8 rounded border hairline">
+      <div class="heading accent-text text-3xl font-bold mb-3">Burst pipes</div>
+      <p class="muted leading-relaxed mb-6">Emergency leak isolation, repair, and dry-out. We're on site within 60 minutes.</p>
+      <a href="tel:+15035550101" class="accent-text font-semibold uppercase tracking-wider text-sm">Get help now →</a>
+    </div>
+    <div class="surface p-8 rounded border hairline">
+      <div class="heading accent-text text-3xl font-bold mb-3">HVAC repair</div>
+      <p class="muted leading-relaxed mb-6">Furnace, AC, heat pump diagnostics and repair. All major brands.</p>
+      <a href="#book" class="accent-text font-semibold uppercase tracking-wider text-sm">Book a tech →</a>
+    </div>
+    <div class="surface p-8 rounded border hairline">
+      <div class="heading accent-text text-3xl font-bold mb-3">Drain cleaning</div>
+      <p class="muted leading-relaxed mb-6">Hydro jetting, camera inspection, root removal. Flat-rate, no surprises.</p>
+      <a href="#book" class="accent-text font-semibold uppercase tracking-wider text-sm">Schedule →</a>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="surface hairline border-y">
+  <div class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div class="aspect-[4/3] rounded overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=80" alt="Plumbing crew at work" class="w-full h-full object-cover" />
+    </div>
+    <div>
+      <p class="accent-text heading font-semibold tracking-widest mb-3">About Ironclad</p>
+      <h2 class="heading text-4xl md:text-5xl font-extrabold mb-6">A crew that shows up. On time. In uniform.</h2>
+      <p class="muted leading-relaxed mb-4 text-lg">Family-owned since 2014. Licensed in Oregon (#OR-218) and Washington (#WA-PLM-77410).</p>
+      <p class="muted leading-relaxed text-lg">No subcontractors. No upsells. Every tech is W-2, background-checked, and trained on our equipment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Email capture (mandatory TDS Starter section) -->
+<section class="max-w-7xl mx-auto px-6 py-20 text-center">
+  <h2 class="heading text-4xl md:text-5xl font-extrabold mb-3">Get <span class="accent-text">$50 off</span> your first service call.</h2>
+  <p class="muted mb-8 text-lg">Drop your email — we'll text you a coupon code valid for 90 days.</p>
+  <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Coupon sent ✓'">
+    <input required type="email" placeholder="you@email.com" class="flex-1 px-5 py-4 rounded border hairline bg-transparent text-base" />
+    <button class="accent heading text-lg font-bold px-6 py-4 rounded">Claim $50</button>
+  </form>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="surface hairline border-y">
+  <div class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12">
+    <div>
+      <p class="accent-text heading font-semibold tracking-widest mb-3">Contact</p>
+      <h2 class="heading text-4xl md:text-5xl font-extrabold mb-6">Talk to a real human, fast.</h2>
+      <ul class="space-y-3 text-lg">
+        <li><span class="muted uppercase tracking-wider text-sm block">Dispatch</span><a href="tel:+15035550101" class="accent-text heading font-bold text-2xl">(503) 555-0101</a></li>
+        <li><span class="muted uppercase tracking-wider text-sm block">Email</span>dispatch@ironclad-pdx.com</li>
+        <li><span class="muted uppercase tracking-wider text-sm block">Service area</span>Portland, Beaverton, Hillsboro, Gresham</li>
+      </ul>
+    </div>
+    <form id="book" class="space-y-4" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Quote requested ✓'">
+      <input required placeholder="Your name" class="w-full px-5 py-4 rounded border hairline bg-transparent text-base" />
+      <input required type="tel" placeholder="Phone (we'll call within 15 min)" class="w-full px-5 py-4 rounded border hairline bg-transparent text-base" />
+      <textarea required placeholder="What's going on? (e.g., 'no hot water', 'leak under sink')" rows="4" class="w-full px-5 py-4 rounded border hairline bg-transparent text-base"></textarea>
+      <button class="accent heading text-lg font-bold w-full px-6 py-4 rounded">Request quote</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="max-w-7xl mx-auto px-6 py-10 flex flex-wrap items-center justify-between gap-4 text-sm muted">
+    <div>© Ironclad Plumbing & HVAC · Demo for TDS Bold Trade preset</div>
+    <div>Built by <a href="https://github.com/taylorjason0314-ai" class="accent-text underline">Taylor Digital Systems</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

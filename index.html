@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>TDS Starter Design Presets</title>
+<meta name="description" content="The three Taylor Digital Systems Starter design presets — Clean Minimal, Bold Trade, Warm Wellness — plus the deterministic classifier." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html, body { font-family: 'Inter', system-ui, sans-serif; background: #0F172A; color: #F8FAFC; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .card { background: #1E293B; border: 1px solid #334155; }
+  .card:hover { border-color: #64748B; }
+  .swatch { width: 36px; height: 36px; border-radius: 8px; display: inline-block; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.1); }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #334155; font-size: 14px; vertical-align: top; }
+  th { background: #1E293B; color: #94A3B8; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; font-size: 12px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+  .b-clean { background: #0F766E; color: #FFF; }
+  .b-bold { background: #F59E0B; color: #0B1220; }
+  .b-warm { background: #C2410C; color: #FFF; }
+</style>
+</head>
+<body>
+
+<div class="max-w-6xl mx-auto px-6 py-16">
+
+  <header class="mb-16">
+    <p class="mono text-sm text-amber-400 tracking-widest uppercase mb-3">TDS · A1 / G2</p>
+    <h1 class="text-5xl md:text-6xl font-bold tracking-tight mb-4">Starter design presets</h1>
+    <p class="text-xl text-slate-400 max-w-2xl">Three baseline templates and the deterministic classifier that picks one per client — so the Starter build never waits on a CEO design call.</p>
+  </header>
+
+  <!-- The three presets -->
+  <section class="grid md:grid-cols-3 gap-6 mb-20">
+
+    <a href="./clean-minimal.html" class="card rounded-2xl p-6 block transition">
+      <span class="badge b-clean mb-4">Clean Minimal</span>
+      <h2 class="text-2xl font-semibold mb-2">Clean Minimal</h2>
+      <p class="text-slate-400 text-sm mb-5">Beauty, wellness, professional services. White/cream + 1 accent, sans-serif, generous whitespace.</p>
+      <div class="flex gap-2 mb-5">
+        <span class="swatch" style="background: #FAFAF7"></span>
+        <span class="swatch" style="background: #0A0A0A"></span>
+        <span class="swatch" style="background: #0F766E"></span>
+      </div>
+      <div class="mono text-xs text-slate-500">Inter · accent #0F766E →</div>
+    </a>
+
+    <a href="./bold-trade.html" class="card rounded-2xl p-6 block transition">
+      <span class="badge b-bold mb-4">Bold Trade</span>
+      <h2 class="text-2xl font-semibold mb-2">Bold Trade</h2>
+      <p class="text-slate-400 text-sm mb-5">Plumbing/HVAC/contractors/auto. Dark + bold accent, condensed sans, photo-led hero.</p>
+      <div class="flex gap-2 mb-5">
+        <span class="swatch" style="background: #0B1220"></span>
+        <span class="swatch" style="background: #F59E0B"></span>
+        <span class="swatch" style="background: #DC2626"></span>
+      </div>
+      <div class="mono text-xs text-slate-500">Barlow Condensed + Inter · accent #F59E0B →</div>
+    </a>
+
+    <a href="./warm-wellness.html" class="card rounded-2xl p-6 block transition">
+      <span class="badge b-warm mb-4">Warm Wellness</span>
+      <h2 class="text-2xl font-semibold mb-2">Warm Wellness</h2>
+      <p class="text-slate-400 text-sm mb-5">Food, family services, community. Warm earth tones, serif headlines, lifestyle photography.</p>
+      <div class="flex gap-2 mb-5">
+        <span class="swatch" style="background: #FBF7F0"></span>
+        <span class="swatch" style="background: #3F2D1E"></span>
+        <span class="swatch" style="background: #C2410C"></span>
+      </div>
+      <div class="mono text-xs text-slate-500">Fraunces + Inter · accent #C2410C →</div>
+    </a>
+
+  </section>
+
+  <!-- Classifier -->
+  <section class="mb-20">
+    <h2 class="text-3xl font-bold mb-3">Deterministic classifier</h2>
+    <p class="text-slate-400 mb-8">Input: <span class="mono text-amber-300">business_type</span> (from intake) + <span class="mono text-amber-300">instagram_palette</span> (dominant hue from latest 9 IG posts). Output: one preset. Default on uncertainty: <span class="badge b-clean">Clean Minimal</span>.</p>
+
+    <h3 class="text-xl font-semibold mb-3 mt-10">Step 1 — Business type → preset (primary signal)</h3>
+    <div class="overflow-x-auto card rounded-xl">
+      <table>
+        <thead><tr><th>Match (case-insensitive substring of BUSINESS TYPE)</th><th>Preset</th></tr></thead>
+        <tbody>
+          <tr><td>beauty · salon · spa · esthet · lash · brow · nail · hair · makeup · med-spa · dermat · cosmet</td><td><span class="badge b-clean">Clean Minimal</span></td></tr>
+          <tr><td>wellness · yoga · pilates · meditation · holistic · acupunct · massage · therap · mental health · coach</td><td><span class="badge b-warm">Warm Wellness</span> <span class="text-slate-500 text-xs">(may override to Clean Minimal — see Step 2)</span></td></tr>
+          <tr><td>consult · advisory · account · bookkeep · financ · attorney · law · legal · real estate · agent · broker · photogr · design · architect</td><td><span class="badge b-clean">Clean Minimal</span></td></tr>
+          <tr><td>plumb · hvac · heat · cool · air condition · electric · contract · construct · roof · paint · landscap · lawn · pest · auto · mechanic · tow · garage · body shop · detail · weld · mason</td><td><span class="badge b-bold">Bold Trade</span></td></tr>
+          <tr><td>restaurant · café · cafe · coffee · bakery · baker · food · kitchen · catering · bar · brew · winery · deli · ice cream · juice</td><td><span class="badge b-warm">Warm Wellness</span></td></tr>
+          <tr><td>family · child care · daycare · preschool · tutor · family photo · newborn · community · church · non-profit · nonprofit · ngo · florist · flower</td><td><span class="badge b-warm">Warm Wellness</span></td></tr>
+          <tr><td>fitness · gym · crossfit · hiit · boxing · strength</td><td><span class="badge b-bold">Bold Trade</span></td></tr>
+          <tr><td>tech · software · saas · ai · agency (creative/marketing)</td><td><span class="badge b-clean">Clean Minimal</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="text-xl font-semibold mb-3 mt-10">Step 2 — Instagram palette override</h3>
+    <ul class="space-y-2 text-slate-300 list-disc list-inside">
+      <li>If primary preset is <span class="badge b-clean">Clean Minimal</span> AND IG palette is dominantly <strong>warm</strong> (&gt;50% of pixels in hue 15°–65°: orange / red / brown / amber) → override to <span class="badge b-warm">Warm Wellness</span>.</li>
+      <li>If primary preset is <span class="badge b-warm">Warm Wellness</span> AND IG palette is dominantly <strong>cool</strong> (&gt;50% in hue 180°–240°: blue / teal / cyan) AND business is <em>wellness-only</em> (not food / family / community) → override to <span class="badge b-clean">Clean Minimal</span>.</li>
+      <li>If primary preset is <span class="badge b-bold">Bold Trade</span> → IG palette is informational only. Do NOT downgrade Bold Trade to a softer preset (trades need bold). Use IG palette only to tune the accent.</li>
+    </ul>
+
+    <h3 class="text-xl font-semibold mb-3 mt-10">Step 3 — Tie-breakers</h3>
+    <ul class="space-y-2 text-slate-300 list-disc list-inside">
+      <li>Business type matches multiple rows in Step 1 → take the <strong>first matching row in table order</strong>.</li>
+      <li>Business type matches none → default to <span class="badge b-clean">Clean Minimal</span>.</li>
+      <li>Instagram unavailable / private / fewer than 9 posts → skip Step 2; use Step 1 result.</li>
+      <li>Step 1 and Step 2 conflict → take Step 2 (the palette reflects the client's actual brand more than the category default).</li>
+      <li>If a human override is needed for a real reason ("client explicitly asked for X"), record the override in the build checklist with a one-line reason. CEO is consulted only when the FE cannot classify after Steps 1–3.</li>
+    </ul>
+  </section>
+
+  <!-- Tokens -->
+  <section class="mb-16">
+    <h2 class="text-3xl font-bold mb-3">Design tokens</h2>
+    <p class="text-slate-400 mb-6">Each preset ships a <span class="mono text-amber-300">tokens/[preset].json</span> file. Drop it into Tailwind via <span class="mono">extend.colors</span> or import directly into Lovable's theme editor. Demos above are self-contained HTML using these tokens inline.</p>
+    <div class="grid md:grid-cols-3 gap-4">
+      <a href="./tokens/clean-minimal.json" class="card rounded-xl p-4 mono text-sm hover:border-slate-500">tokens/clean-minimal.json →</a>
+      <a href="./tokens/bold-trade.json" class="card rounded-xl p-4 mono text-sm hover:border-slate-500">tokens/bold-trade.json →</a>
+      <a href="./tokens/warm-wellness.json" class="card rounded-xl p-4 mono text-sm hover:border-slate-500">tokens/warm-wellness.json →</a>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-700 pt-8 text-sm text-slate-500">
+    <p>Taylor Digital Systems · Starter pipeline G2 deliverable · <a class="text-amber-400 underline" href="https://github.com/taylorjason0314-ai/tds-starter-presets">github.com/taylorjason0314-ai/tds-starter-presets</a></p>
+  </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "name": "Bold Trade",
+  "id": "bold-trade",
+  "best_for": ["plumbing", "HVAC", "electrician", "contractor", "construction", "roofing", "painting", "landscaping", "pest control", "auto repair", "towing", "body shop", "mechanic", "gym", "crossfit"],
+  "colors": {
+    "bg": "#0B1220",
+    "surface": "#111827",
+    "fg": "#F9FAFB",
+    "muted": "#9CA3AF",
+    "line": "#1F2937",
+    "accent": "#F59E0B",
+    "accent_ink": "#0B1220",
+    "danger": "#DC2626"
+  },
+  "typography": {
+    "heading_family": "Barlow Condensed",
+    "heading_weight": 800,
+    "heading_transform": "uppercase",
+    "heading_tracking": "0.01em",
+    "body_family": "Inter",
+    "body_weight": 400,
+    "h1_size_px": [72, 88],
+    "body_size_px": 18,
+    "line_height_body": 1.6,
+    "line_height_heading": 1.0
+  },
+  "layout": {
+    "max_width_px": 1280,
+    "section_padding_y_px": 64,
+    "card_radius_px": 4,
+    "button_radius": "rounded"
+  },
+  "imagery": {
+    "tone": "high contrast, action, equipment",
+    "photo_subjects": ["worker in branded gear", "truck on job site", "before/after"],
+    "filter": "saturated, sharp"
+  },
+  "cta_style": {
+    "primary": "filled accent, sharp corners, condensed-uppercase",
+    "secondary": "outlined accent, sharp corners",
+    "tertiary_required": "tel: link with phone number prominently in header"
+  },
+  "required_elements": ["24/7 ribbon if applicable", "phone number in header always", "Lic. # in trust strip"],
+  "demo_url_path": "/bold-trade.html"
+}

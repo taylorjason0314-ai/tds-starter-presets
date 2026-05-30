@@ -1,0 +1,44 @@
+{
+  "name": "Warm Wellness",
+  "id": "warm-wellness",
+  "best_for": ["restaurant", "cafe", "bakery", "catering", "food truck", "florist", "family services", "childcare", "preschool", "family photography", "community/nonprofit", "yoga", "pilates", "holistic wellness"],
+  "colors": {
+    "bg": "#FBF7F0",
+    "surface": "#F2EBE0",
+    "fg": "#3F2D1E",
+    "muted": "#876B52",
+    "line": "#E4D9C5",
+    "accent": "#C2410C",
+    "accent_ink": "#FFFFFF",
+    "accent_soft": "#FBD9C4"
+  },
+  "typography": {
+    "heading_family": "Fraunces",
+    "heading_weight": 400,
+    "heading_tracking": "0em",
+    "italic_ok": true,
+    "body_family": "Inter",
+    "body_weight": 400,
+    "h1_size_px": [56, 72],
+    "body_size_px": 18,
+    "line_height_body": 1.7,
+    "line_height_heading": 1.1
+  },
+  "layout": {
+    "max_width_px": 1152,
+    "section_padding_y_px": 80,
+    "card_radius_px": 24,
+    "button_radius": "rounded-full",
+    "decorative_shapes": ["blob/asymmetric rounded image frames"]
+  },
+  "imagery": {
+    "tone": "warm golden-hour, lifestyle, hands-on",
+    "photo_subjects": ["food being prepared", "people gathering", "natural textures"],
+    "filter": "warm, slightly soft, organic"
+  },
+  "cta_style": {
+    "primary": "filled accent, rounded-full, serif",
+    "secondary": "outlined accent, rounded-full, serif"
+  },
+  "demo_url_path": "/warm-wellness.html"
+}

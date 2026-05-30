@@ -1,0 +1,41 @@
+{
+  "name": "Clean Minimal",
+  "id": "clean-minimal",
+  "best_for": ["beauty", "salon", "spa", "esthetician", "med-spa", "consultant", "accountant", "attorney", "real estate", "photographer", "tech/saas", "creative agency"],
+  "colors": {
+    "bg": "#FAFAF7",
+    "surface": "#FFFFFF",
+    "fg": "#0A0A0A",
+    "muted": "#737373",
+    "line": "#E7E5E0",
+    "accent": "#0F766E",
+    "accent_ink": "#FFFFFF"
+  },
+  "typography": {
+    "heading_family": "Inter",
+    "heading_weight": 300,
+    "heading_tracking": "-0.02em",
+    "body_family": "Inter",
+    "body_weight": 400,
+    "h1_size_px": [60, 72],
+    "body_size_px": 17,
+    "line_height_body": 1.6,
+    "line_height_heading": 1.1
+  },
+  "layout": {
+    "max_width_px": 1152,
+    "section_padding_y_px": 96,
+    "card_radius_px": 24,
+    "button_radius": "rounded-full"
+  },
+  "imagery": {
+    "tone": "light, bright, lots of whitespace",
+    "photo_subjects": ["single portrait", "interior with negative space", "product still life on white"],
+    "filter": "natural, slightly desaturated"
+  },
+  "cta_style": {
+    "primary": "filled accent, rounded-full, text-sm/base",
+    "secondary": "outlined accent, rounded-full"
+  },
+  "demo_url_path": "/clean-minimal.html"
+}
